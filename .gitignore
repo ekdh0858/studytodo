@@ -1,0 +1,27 @@
+# Gradle
+backend/.gradle/
+backend/build/
+backend/out/
+backend/bin/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+
+# VS Code
+.vscode/
+
+# Node
+frontend/node_modules/
+frontend/.svelte-kit/
+frontend/build/
+
+# Environment
+.env
+.env.local
+backend/src/main/resources/application-local.yml
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cmd.exe /c \"gradlew.bat compileJava\")",
+      "Bash(cmd.exe /c \"gradle compileJava\")",
+      "Bash(where gradle:*)",
+      "Bash(gradle wrapper:*)",
+      "Bash(./gradlew compileJava)",
+      "Bash(./gradlew test:*)"
+    ]
+  }
+}
